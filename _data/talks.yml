@@ -1,0 +1,26 @@
+# Conference presentations and abstracts.
+
+- year: 2026
+  title: "AI-Enabled Mucus Segmentation in Nasal Endoscopy with State Space and Attention-Based Modeling"
+  authors: "Gyawali, D., Fujiwara, A., et al."
+  venue: "XXIII World Congress of Otorhinolaryngology–Head and Neck Surgery (IFOS)"
+  location: "Istanbul, Türkiye"
+
+- year: 2025
+  title: "Machine Learning-Enhanced Clinical Decision Support for Diagnosing Sinusitis with Nasal Endoscopy"
+  authors: "Gyawali, D., et al."
+  venue: "American Rhinology Society 71st Annual Meeting"
+  location: "Indianapolis, IN"
+
+- year: 2025
+  title: "Automated Classification and Segmentation of Mucus Morphology in Nasal Endoscopy Using YOLOv11 for Enhanced Clinical Decision-Making"
+  authors: "Gyawali, D., Bidwell, J., et al."
+  venue: "AMIA Clinical Informatics Conference"
+  location: "Anaheim, CA"
+
+- year: 2024
+  title: "Region-Transformer: Self-Attention Region-Based Class-Agnostic Point Cloud Segmentation"
+  authors: "Gyawali, D., Karki, B., et al."
+  venue: "LSU EECS Graduate Student Research Symposium"
+  location: "Baton Rouge, LA"
+  note: "Best Poster Presentation Award"

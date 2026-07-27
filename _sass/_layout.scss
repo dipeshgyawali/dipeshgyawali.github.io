@@ -1,0 +1,201 @@
+// Page shell: containers, header, footer.
+
+.wrap {
+  width: 100%;
+  max-width: var(--measure-wide);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.wrap--prose { max-width: var(--measure-prose); }
+
+.site-main {
+  flex: 1 0 auto;
+  padding-block: var(--space-8) var(--space-9);
+}
+
+// ---- Header ---------------------------------------------------------------
+
+.site-header {
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  // Sticky header over content needs a hair of separation on scroll.
+  backdrop-filter: saturate(180%) blur(8px);
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: 4rem;
+}
+
+.site-brand {
+  font-family: var(--font-serif);
+  font-size: var(--text-md);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover { color: var(--accent); }
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.site-nav__list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav__list li { margin: 0; }
+
+.site-nav__link {
+  display: block;
+  padding: var(--space-2) var(--space-3);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  text-decoration: none;
+  border-radius: var(--radius);
+  transition: color var(--transition), background var(--transition);
+
+  &:hover {
+    color: var(--ink);
+    background: var(--paper-raised);
+  }
+
+  &[aria-current="page"] {
+    color: var(--ink);
+    font-weight: 600;
+    box-shadow: inset 0 -2px 0 var(--accent);
+  }
+}
+
+// Toggles
+
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: color var(--transition), background var(--transition),
+    border-color var(--transition);
+
+  &:hover {
+    color: var(--ink);
+    background: var(--paper-raised);
+    border-color: var(--rule);
+  }
+
+  svg {
+    width: 1.125rem;
+    height: 1.125rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+// Only one of the two theme glyphs shows at a time.
+.theme-toggle__moon { display: none; }
+
+:root[data-theme="dark"] .theme-toggle__sun { display: none; }
+:root[data-theme="dark"] .theme-toggle__moon { display: block; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle__sun { display: none; }
+  :root:not([data-theme="light"]) .theme-toggle__moon { display: block; }
+}
+
+.nav-toggle { display: none; }
+
+// ---- Mobile nav -----------------------------------------------------------
+
+@media (max-width: 46rem) {
+  // The collapsed overlay only makes sense when JS can reopen it. Without JS
+  // the list stays a plain wrapping row, which is still fully usable.
+  :root.js .nav-toggle { display: inline-flex; }
+
+  :root.js .site-nav__list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: var(--space-2) var(--gutter) var(--space-4);
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    box-shadow: 0 8px 24px var(--shadow);
+  }
+
+  .site-nav__list { flex-wrap: wrap; }
+
+  .site-nav__list[hidden] { display: none; }
+
+  :root.js .site-nav__link {
+    padding: var(--space-3) var(--space-2);
+    font-size: var(--text-base);
+    border-bottom: 1px solid var(--rule);
+
+    &[aria-current="page"] { box-shadow: inset 2px 0 0 var(--accent); }
+  }
+
+  :root.js .site-nav__list li:last-child .site-nav__link { border-bottom: 0; }
+}
+
+// ---- Footer ---------------------------------------------------------------
+
+.site-footer {
+  flex-shrink: 0;
+  border-top: 1px solid var(--rule);
+  padding-block: var(--space-6);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.site-footer__note {
+  margin: 0;
+  line-height: var(--leading-snug);
+}
+
+.site-footer__built {
+  display: block;
+  color: var(--ink-faint);
+  font-size: var(--text-xs);
+  margin-top: var(--space-1);
+}

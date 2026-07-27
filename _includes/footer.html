@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <p class="site-footer__note">
+      &copy; {{ 'now' | date: "%Y" }} {{ site.title }}
+      <span class="site-footer__built">
+        Built with Jekyll &middot;
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </span>
+    </p>
+
+    {% include social-links.html class="social--footer" labels="false" %}
+  </div>
+</footer>

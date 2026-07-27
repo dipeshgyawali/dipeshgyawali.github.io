@@ -1,0 +1,114 @@
+---
+layout: page
+title: Service &amp; Teaching
+permalink: /service/
+wide: true
+lede: >-
+  Peer review, professional membership, teaching, and the awards and funding
+  that have supported this work.
+---
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Peer Review &mdash; Journals</h2>
+  </div>
+  <ul class="plain-list">
+    {%- for journal in site.data.service.journals %}
+    <li>{{ journal }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Peer Review &mdash; Conferences</h2>
+  </div>
+  <ul class="plain-list">
+    {%- for conf in site.data.service.conferences %}
+    <li>{{ conf }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Professional Memberships</h2>
+  </div>
+  <ul class="plain-list">
+    {%- for member in site.data.service.memberships %}
+    <li>
+      {%- if member.url -%}
+        <a href="{{ member.url }}" rel="noopener" target="_blank">{{ member.name }}</a>
+      {%- else -%}
+        {{ member.name }}
+      {%- endif -%}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Teaching &amp; Mentoring</h2>
+  </div>
+  <ul class="entry-list">
+    {%- for role in site.data.service.teaching %}
+    <li class="entry">
+      <div class="entry__aside">{{ role.period }}</div>
+      <div>
+        <span class="entry__title">{{ role.title }}</span>
+        <span class="entry__meta">{{ role.org }}</span>
+        {%- if role.note %}
+        <span class="entry__note">{{ role.note }}</span>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+
+  <ul class="plain-list plain-list--notes">
+    {%- for item in site.data.service.mentoring %}
+    <li>{{ item }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Awards &amp; Honors</h2>
+  </div>
+  <ul class="entry-list">
+    {%- for award in site.data.awards.honors %}
+    <li class="entry entry--tight">
+      <div class="entry__aside">{{ award.year }}</div>
+      <div>
+        <span class="entry__title">{{ award.title }}</span>
+        <span class="entry__meta">{{ award.org }}</span>
+        {%- if award.note %}
+        <span class="entry__note">{{ award.note }}</span>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Sponsored Research</h2>
+  </div>
+  <ul class="entry-list">
+    {%- for grant in site.data.awards.grants %}
+    <li class="entry entry--tight">
+      <div class="entry__aside">{{ grant.year }}</div>
+      <div>
+        <span class="entry__title">{{ grant.title }}</span>
+        <span class="entry__meta">{{ grant.org }}</span>
+        {%- if grant.note %}
+        <span class="entry__note">{{ grant.note }}</span>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<div class="wrap {% if page.wide %}{% else %}wrap--prose{% endif %}">
+  <header class="page-header">
+    <h1 class="page-header__title">{{ page.title }}</h1>
+    {%- if page.lede %}
+    <p class="page-header__lede">{{ page.lede }}</p>
+    {%- endif %}
+  </header>
+
+  {{ content }}
+</div>

@@ -1,0 +1,22 @@
+{%- comment -%}
+  One project card. Params: project (a _data/research.yml projects entry)
+{%- endcomment -%}
+
+{%- assign r = include.project -%}
+
+<article class="card">
+  {%- if r.eyebrow %}
+  <p class="card__eyebrow">{{ r.eyebrow }}</p>
+  {%- endif %}
+  <h3 class="card__title">
+    {%- if r.url -%}
+      <a href="{{ r.url }}">{{ r.title }}</a>
+    {%- else -%}
+      {{ r.title }}
+    {%- endif -%}
+  </h3>
+  <p class="card__body">{{ r.summary }}</p>
+  {%- if r.meta %}
+  <p class="card__meta">{{ r.meta }}</p>
+  {%- endif %}
+</article>

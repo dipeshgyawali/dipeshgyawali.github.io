@@ -1,0 +1,148 @@
+# Publications.
+#
+# IMPORTANT: keep this file in reverse-chronological order (newest first).
+# The pages render entries in file order and never re-sort, so the order you
+# see here is exactly the order that appears on the site.
+#
+# Fields: type (journal | conference | preprint | review), year, title,
+# authors, venue, detail, doi, url, status, thumbnail, thumbnail_alt.
+# "Gyawali, D." in `authors` is emphasised automatically by _includes/publication.html.
+#
+# thumbnail: /assets/img/pubs/<slug>.jpg — a teaser figure, 4:3, ~640x480.
+#   The figure column appears as soon as ANY entry here has one; entries
+#   without a thumbnail then show a quiet typographic placeholder so rows stay
+#   aligned. With no thumbnails anywhere, the page stays a clean text list.
+# thumbnail_alt: describe what the figure shows, for screen readers.
+
+- type: conference
+  year: 2026
+  title: "Depth-Guided Semantic Mapping of 3D Endoscopic Reconstructions"
+  authors: "Gyawali, D., Rogers, J., Green, D., et al."
+  venue: "International Conference on Pattern Recognition (ICPR)"
+
+- type: journal
+  year: 2026
+  title: "AI-Enabled Mucus Segmentation in Nasal Endoscopy with State Space and Attention-Based Modeling"
+  authors: "Gyawali, D., Bidwell, J., Karras, E., Mundy, T. J., Baker, K. E., Bartolone, E. D., Patel, D., Fujiwara, A., and McCoul, E. D."
+  venue: "Laryngoscope Investigative Otolaryngology"
+  detail: "11(3), e70467"
+  doi: "10.1002/lio2.70467"
+  thumbnail: /assets/img/pubs/mucus-segmentation-ssm.jpg
+  thumbnail_alt: "SSM-MucusNet architecture: a state-space encoder, hierarchical skip connections and an up-sampling decoder."
+
+- type: journal
+  year: 2026
+  title: "Machine Learning-Enhanced Clinical Decision Support for Diagnosing Sinusitis with Nasal Endoscopy"
+  authors: "Gyawali, D., Mundy, T., Hosseini, M., et al."
+  venue: "International Forum of Allergy & Rhinology"
+  detail: "16(2), 152–161"
+  doi: "10.1002/alr.70045"
+  thumbnail: /assets/img/pubs/sinusitis-decision-support.jpg
+  thumbnail_alt: "Process flow from nasal endoscopy video through labelling, YOLOv11 segmentation, inference and rule-based sinusitis detection."
+
+- type: journal
+  year: 2025
+  title: "Classification and Segmentation of Mucus Morphology Using Deep Learning During Diagnostic Nasal Endoscopy"
+  authors: "Gyawali, D., Bidwell, J., Bhatia, S. S., Fujiwara, A., Mundy, T., Baker, K., Bartolone, E., Patel, D., and McCoul, E. D."
+  venue: "International Forum of Allergy & Rhinology"
+  detail: "15(11), 1293–1295"
+  doi: "10.1002/alr.70004"
+  thumbnail: /assets/img/pubs/mucus-morphology.jpg
+  thumbnail_alt: "Grid of endoscopy frames with segmented mucus and predicted morphology classes: crust, glob and strand."
+
+- type: journal
+  year: 2025
+  title: "Real-Time Augmentation of Diagnostic Nasal Endoscopy Video Using AI-Enabled Edge Computing"
+  authors: "Bidwell, J., Gyawali, D., Morse, J., Ganeshan, V., Nguyen, T., and McCoul, E. D."
+  venue: "International Forum of Allergy & Rhinology"
+  detail: "15(2), 191–194"
+  doi: "10.1002/alr.23458"
+  thumbnail: /assets/img/pubs/realtime-edge-endoscopy.jpg
+  thumbnail_alt: "Diagram of a nasal endoscope feeding an NVIDIA Jetson edge device that overlays detections on a live monitor."
+
+- type: conference
+  year: 2024
+  title: "Region-Transformer: Self-Attention Region-Based Class-Agnostic Point Cloud Segmentation"
+  authors: "Gyawali, D., Zhang, J., and Karki, B. B."
+  venue: "Proceedings of the 19th International Conference on Computer Vision Theory and Applications (VISAPP)"
+  detail: "341–348"
+  doi: "10.5220/0012424500003660"
+  thumbnail: /assets/img/pubs/region-transformer.jpg
+  thumbnail_alt: "A 3D point-cloud scan of an industrial facility coloured into learned spatial regions."
+
+- type: journal
+  year: 2024
+  title: "Enhancing Nasal Endoscopy: Classification, Detection, and Segmentation of Anatomic Landmarks Using a Convolutional Neural Network"
+  authors: "Ganeshan, V., Bidwell, J., Gyawali, D., Nguyen, T. S., Morse, J., Smith, M. P., Barton, B. M., and McCoul, E. D."
+  venue: "International Forum of Allergy & Rhinology"
+  detail: "14(9), 1521–1524"
+  doi: "10.1002/alr.23384"
+  thumbnail: /assets/img/pubs/anatomic-landmarks.jpg
+  thumbnail_alt: "Grid of nasal endoscopy frames with detected anatomical landmarks outlined."
+
+- type: preprint
+  year: 2023
+  title: "Comparative Analysis of CPU and GPU Profiling for Deep Learning Models"
+  authors: "Gyawali, D."
+  venue: "arXiv"
+  detail: "arXiv:2309.02521"
+  doi: "10.48550/arXiv.2309.02521"
+  url: "https://arxiv.org/abs/2309.02521"
+  thumbnail: /assets/img/pubs/cpu-gpu-profiling.jpg
+  thumbnail_alt: "Diagram contrasting a CPU's few large cores with a GPU's many small cores."
+
+- type: preprint
+  year: 2023
+  title: "Mixed Reality: The Interface of the Future"
+  authors: "Gyawali, D."
+  venue: "arXiv"
+  detail: "arXiv:2309.00819"
+  doi: "10.48550/arXiv.2309.00819"
+  url: "https://arxiv.org/abs/2309.00819"
+  thumbnail: /assets/img/pubs/mixed-reality.jpg
+  thumbnail_alt: "Line chart tracking VR headset prices from 2016 to 2023."
+
+- type: conference
+  year: 2020
+  title: "Age Range Estimation Using MTCNN and VGG-Face Model"
+  authors: "Gyawali, D., Pokharel, P., Chauhan, A., and Shakya, S. C."
+  venue: "Proceedings of the 11th IEEE International Conference on Computing, Communication and Networking Technologies (ICCCNT)"
+  detail: "1–6"
+  doi: "10.1109/ICCCNT49239.2020.9225443"
+  thumbnail: /assets/img/pubs/age-range-estimation.jpg
+  thumbnail_alt: "Convolutional network diagram: five Conv2D and max-pooling stages feeding fully connected and softmax layers."
+
+- type: journal
+  year: 2020
+  title: "Analysis of Fine-Tuned Deep CNN Models for Waste Classification"
+  authors: "Gyawali, D., Regmi, A., Shakya, A., Gautam, A., and Shrestha, S."
+  venue: "International Journal of Advanced Engineering"
+  detail: "3(2), 69–78"
+  thumbnail: /assets/img/pubs/waste-classification.jpg
+  thumbnail_alt: "Four photographed waste items used for classification: a plastic bottle, a metal can, a glass jar and newspaper."
+
+# --- Manuscripts under review (no year; rendered last) ---
+
+- type: review
+  title: "Deep Learning-Assisted Endoscopy for Evaluating Chronic Rhinosinusitis with and without Nasal Polyps"
+  authors: "Gyawali, D. et al."
+  venue: "Otolaryngology–Head and Neck Surgery"
+  status: "Under review"
+
+- type: review
+  title: "Computer Vision and AI in Endoscopy: A Systematic Review"
+  authors: "Baker, K., Karras, E., Bartolone, E., Patel, D., Conley, A., Vargas Marin, V., O'Malley, Q., Gyawali, D., et al."
+  venue: "International Journal of Medical Informatics"
+  status: "Under review"
+
+- type: review
+  title: "Differentiation of Polypoid Change of the Middle Turbinate from Sinonasal Polyposis Using a Deep Learning Model"
+  authors: "Mankowski, N., Gyawali, D., et al."
+  venue: "Otolaryngology–Head and Neck Surgery"
+  status: "Under review"
+
+- type: review
+  title: "Laterality as a Primary Machine-Learning Task in Clinical Nasal Endoscopy"
+  authors: "Wong, J., Gyawali, D., et al."
+  venue: "Otolaryngology–Head and Neck Surgery"
+  status: "Under review"

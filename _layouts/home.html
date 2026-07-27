@@ -1,0 +1,91 @@
+---
+layout: default
+---
+<div class="wrap">
+
+  <section class="hero">
+    <img
+      class="hero__portrait"
+      src="{{ site.portrait | relative_url }}"
+      alt="Portrait of {{ site.title }}"
+      width="136"
+      height="136"
+    >
+    <div>
+      <h1 class="hero__name">{{ site.title }}</h1>
+      <p class="hero__role">
+        {{ site.affiliation.role }} &middot; {{ site.affiliation.org }}
+      </p>
+      <p class="hero__bio">
+        I build computer vision systems for medical endoscopy — models that
+        recognise anatomy and pathology in endoscopic video, reconstruct the
+        space the endoscope moves through, and run fast enough to be useful
+        during the procedure rather than after it.
+      </p>
+      {% include social-links.html %}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section__head">
+      <h2 class="section__title">Research</h2>
+      <a class="section__more" href="{{ '/research/' | relative_url }}">All research</a>
+    </div>
+    <div class="card-grid">
+      {%- assign featured = site.data.research.projects | slice: 0, 3 %}
+      {%- for project in featured %}
+        {% include research-card.html project=project %}
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section__head">
+      <h2 class="section__title">Selected Publications</h2>
+      <a class="section__more" href="{{ '/publications/' | relative_url }}">All publications</a>
+    </div>
+    {%- comment -%}
+      _data/publications.yml is maintained newest-first, so file order is
+      already the order we want here.
+    {%- endcomment -%}
+    {%- assign peer_reviewed = site.data.publications
+        | where_exp: "p", "p.type == 'journal' or p.type == 'conference'" %}
+    {%- comment -%}
+      Deliberately no figure column here: the landing page stays a compact text
+      list so it scans fast. Thumbnails live on /publications/ only.
+    {%- endcomment -%}
+    <ul class="pub-list">
+      {%- for pub in peer_reviewed limit: 4 %}
+        {% include publication.html pub=pub %}
+      {%- endfor %}
+    </ul>
+  </section>
+
+  {%- if site.posts.size > 0 %}
+  <section class="section">
+    <div class="section__head">
+      <h2 class="section__title">Writing</h2>
+      <a class="section__more" href="{{ '/writing/' | relative_url }}">All writing</a>
+    </div>
+    <ul class="post-list">
+      {%- for post in site.posts limit: 2 %}
+      <li class="post-item">
+        <time class="post-item__date" datetime="{{ post.date | date_to_xmlschema }}">
+          {{ post.date | date: "%B %-d, %Y" }}
+        </time>
+        <h3 class="post-item__title">
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </h3>
+        {%- if post.description or post.excerpt %}
+        <p class="post-item__excerpt">
+          {{ post.description | default: post.excerpt | strip_html | truncate: 180 }}
+        </p>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+
+  {{ content }}
+</div>

@@ -1,0 +1,29 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fdfdfb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12141a" media="(prefers-color-scheme: dark)">
+
+{%- seo -%}
+
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+
+{%- comment -%}
+  Applied before first paint so a stored dark preference never flashes white.
+  Kept inline and tiny on purpose.
+{%- endcomment -%}
+<script>
+  (function () {
+    // Lets CSS distinguish a JS-capable browser: without JS the mobile nav
+    // must stay a plain static list rather than a collapsed overlay.
+    document.documentElement.classList.add('js');
+    try {
+      var stored = localStorage.getItem('theme');
+      if (stored === 'dark' || stored === 'light') {
+        document.documentElement.setAttribute('data-theme', stored);
+      }
+    } catch (e) { /* private mode: fall back to the OS preference */ }
+  })();
+</script>

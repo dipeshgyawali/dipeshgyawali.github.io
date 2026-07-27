@@ -1,0 +1,25 @@
+# Peer review, memberships and teaching.
+
+journals:
+  - "International Forum of Allergy & Rhinology"
+  - "Otolaryngology–Head and Neck Surgery"
+
+conferences:
+  - "International Joint Conference on Artificial Intelligence (IJCAI)"
+  - "AMIA Annual Symposium"
+  - "AMIA Informatics Summit"
+  - "AMIA Clinical Informatics Conference"
+
+memberships:
+  - name: "American Medical Informatics Association"
+    url: "https://amia.org/"
+
+teaching:
+  - period: "Jan – May 2022"
+    title: "Teaching Assistant"
+    org: "Louisiana State University"
+    note: "Instructed and mentored undergraduate students across two computer science courses, covering algorithms and machine learning foundations."
+
+mentoring:
+  - "Trained medical students in video and image annotation workflows for a multi-year clinical endoscopy dataset."
+  - "Coordinated annotation of more than 35,000 nasal endoscopy images and 4,000 videos across 12 anatomical and pathological classes."

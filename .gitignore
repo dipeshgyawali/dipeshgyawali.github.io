@@ -3,3 +3,16 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+
+# Never publish the CV — kept locally as a content source only.
+CV.pdf
+*.pdf
+
+# Unprocessed source images. Camera originals carry EXIF GPS coordinates, so
+# they stay out of both git and the built site; only stripped, resized copies
+# in assets/img/ are published.
+_originals/
+
+# Bytecode from the tools/ scripts
+__pycache__/
+*.pyc

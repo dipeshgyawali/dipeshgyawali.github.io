@@ -1,0 +1,104 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+wide: true
+lede: >-
+  Peer-reviewed journal and conference papers, preprints, manuscripts under
+  review, and conference presentations.
+---
+
+{%- comment -%}
+  No sorting: _data/publications.yml is maintained newest-first and rendered in
+  file order, so ordering stays predictable within a year too.
+{%- endcomment -%}
+{%- assign journal = site.data.publications | where: "type", "journal" -%}
+{%- assign conference = site.data.publications | where: "type", "conference" -%}
+{%- assign preprint = site.data.publications | where: "type", "preprint" -%}
+{%- assign review = site.data.publications | where: "type", "review" -%}
+
+{%- comment -%}
+  Show the figure column only once at least one publication has a thumbnail;
+  until then the page stays a clean text list rather than rows of placeholders.
+{%- endcomment -%}
+{%- assign with_thumbs = site.data.publications | where_exp: "p", "p.thumbnail" -%}
+{%- assign media = false -%}
+{%- if with_thumbs.size > 0 %}{% assign media = true %}{% endif -%}
+
+<ul class="subnav">
+  <li><a href="#journal">Journal ({{ journal.size }})</a></li>
+  <li><a href="#conference">Conference ({{ conference.size }})</a></li>
+  <li><a href="#preprints">Preprints ({{ preprint.size }})</a></li>
+  <li><a href="#under-review">Under review ({{ review.size }})</a></li>
+  <li><a href="#talks">Talks ({{ site.data.talks.size }})</a></li>
+  {%- if site.social.scholar and site.social.scholar != "" %}
+  <li><a href="https://scholar.google.com/citations?user={{ site.social.scholar }}" rel="noopener" target="_blank">Google Scholar &nearr;</a></li>
+  {%- endif %}
+</ul>
+
+<section class="section" id="journal">
+  <div class="section__head">
+    <h2 class="section__title">Journal Publications</h2>
+  </div>
+  <ul class="pub-list">
+    {%- for pub in journal %}
+      {% include publication.html pub=pub media=media %}
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section" id="conference">
+  <div class="section__head">
+    <h2 class="section__title">Conference Publications</h2>
+  </div>
+  <ul class="pub-list">
+    {%- for pub in conference %}
+      {% include publication.html pub=pub media=media %}
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section" id="preprints">
+  <div class="section__head">
+    <h2 class="section__title">Preprints</h2>
+  </div>
+  <ul class="pub-list">
+    {%- for pub in preprint %}
+      {% include publication.html pub=pub media=media %}
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section" id="under-review">
+  <div class="section__head">
+    <h2 class="section__title">Manuscripts Under Review</h2>
+  </div>
+  <ul class="pub-list">
+    {%- for pub in review %}
+      {% include publication.html pub=pub media=media %}
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section" id="talks">
+  <div class="section__head">
+    <h2 class="section__title">Conference Presentations &amp; Abstracts</h2>
+  </div>
+  <ul class="entry-list">
+    {%- for talk in site.data.talks %}
+    <li class="entry entry--tight">
+      <div class="entry__aside">{{ talk.year }}</div>
+      <div>
+        <span class="entry__title">{{ talk.title }}</span>
+        {%- if talk.authors %}
+        <span class="entry__note">{{ talk.authors }}</span>
+        {%- endif %}
+        <span class="entry__meta">{{ talk.venue }}{% if talk.location %}, {{ talk.location }}{% endif %}</span>
+        {%- if talk.note %}
+        <span class="entry__note">{{ talk.note }}</span>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

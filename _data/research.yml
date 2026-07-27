@@ -1,0 +1,56 @@
+# Research interests and project cards.
+
+interests:
+  - title: "Medical Artificial Intelligence"
+    summary: "Models that hold up in the clinic, not only on a held-out split — built with clinicians, validated against clinical endpoints, and documented for regulatory review."
+
+  - title: "Surgical & Endoscopic Video Understanding"
+    summary: "Detection, segmentation and classification of anatomy and pathology in endoscopic video, moving from isolated frames toward procedure-level understanding."
+
+  - title: "3D Reconstruction and Spatial Mapping"
+    summary: "Recovering geometry from monocular endoscopic video and projecting semantic predictions into dense 3D reconstructions of the anatomy."
+
+  - title: "Edge Computing and Trustworthy Clinical AI"
+    summary: "Real-time inference on edge hardware, so a model runs during the procedure rather than after it — together with the honest evaluation, coverage assessment and failure analysis that decide whether it is safe to put in front of a clinician."
+
+projects:
+  - title: "Depth-Guided 3D Semantic Mapping"
+    eyebrow: "3D Vision"
+    summary: >-
+      A pipeline that lifts 2D anatomical segmentation into dense 3D endoscopic
+      reconstructions, projecting per-frame predictions into a consistent
+      spatial map of the nasal cavity.
+    meta: "ICPR 2026"
+
+  - title: "Mucus Morphology and Clinical Decision Support"
+    eyebrow: "Medical AI"
+    summary: >-
+      Segmentation and classification of mucus morphology during diagnostic
+      nasal endoscopy using state-space and attention-based architectures,
+      feeding a decision-support model for sinusitis diagnosis.
+    meta: "Laryngoscope Inv. Otolaryngol. 2026 · IFAR 2025–2026"
+
+  - title: "Real-Time Endoscopy at the Edge"
+    eyebrow: "Deployment"
+    summary: >-
+      Containerised inference and visualisation pipelines running on NVIDIA
+      Jetson hardware, augmenting diagnostic nasal endoscopy video live in the
+      exam room rather than after the fact.
+    meta: "IFAR 2025"
+
+  - title: "Region-Transformer for Point Clouds"
+    eyebrow: "Representation Learning"
+    summary: >-
+      A self-attention method that learns spatially coherent regions for
+      class-agnostic point-cloud segmentation without predefined semantic
+      categories. Applied to large-scale scans from NASA's Michoud Assembly
+      Facility Digital Twin.
+    meta: "VISAPP 2024 · MS thesis"
+
+  - title: "Endoscopic Visual SLAM and Procedure Coverage"
+    eyebrow: "In progress"
+    summary: >-
+      Camera-trajectory estimation and coverage assessment for nasal endoscopy —
+      answering not just what a frame shows, but how much of the anatomy a
+      procedure actually examined.
+    meta: "Ongoing"

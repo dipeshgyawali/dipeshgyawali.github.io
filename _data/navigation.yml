@@ -1,0 +1,26 @@
+# Single source of truth for the header navigation.
+# `match` is the URL prefix used to decide which item is the current page.
+
+- title: Research
+  url: /research/
+  match: /research
+
+- title: Publications
+  url: /publications/
+  match: /publications
+
+- title: Service
+  url: /service/
+  match: /service
+
+- title: Writing
+  url: /writing/
+  match: /writing
+
+- title: Books
+  url: /books/
+  match: /books
+
+- title: About
+  url: /about/
+  match: /about

@@ -1,0 +1,28 @@
+# Awards, honors and funded research.
+
+honors:
+  - year: 2025
+    title: "Research Employee of the Third Quarter"
+    org: "Ochsner Clinic Foundation"
+    note: "Recognition for contributions to clinical AI research."
+
+  - year: 2024
+    title: "Best Poster Presentation Award"
+    org: "LSU EECS Graduate Student Research Symposium"
+    note: "For “Region-Transformer: Self-Attention Region-Based Class-Agnostic Point Cloud Segmentation.”"
+
+  - year: 2022
+    title: "Master’s Graduate Fellowship"
+    org: "Louisiana State University"
+    note: "Two-year graduate assistantship supporting research on NASA’s Digital Twinning project."
+
+  - year: 2018
+    title: "First Place, 15th National Technological Festival"
+    org: "LOCUS"
+    note: "For the project “Automatic Food-Serving Robot.”"
+
+grants:
+  - year: 2025
+    title: "EENT Foundation Research Award"
+    org: "EENT Foundation"
+    note: "Technical contributor to a funded project supporting clinical feasibility and validation of AI-assisted nasal endoscopy."

@@ -1,0 +1,15 @@
+<!-- Placeholder portrait. Replace by adding a photo to assets/img/ and
+     pointing `portrait:` in _config.yml at it. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 136" width="136" height="136" role="img" aria-label="Portrait placeholder">
+  <style>
+    .bg { fill: #f6f5f1; }
+    .fg { fill: #cfccc4; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #191c24; }
+      .fg { fill: #333945; }
+    }
+  </style>
+  <rect class="bg" width="136" height="136"/>
+  <circle class="fg" cx="68" cy="54" r="21"/>
+  <path class="fg" d="M24 136c0-24.3 19.7-44 44-44s44 19.7 44 44z"/>
+</svg>

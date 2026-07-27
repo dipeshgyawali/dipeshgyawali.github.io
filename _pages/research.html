@@ -1,0 +1,68 @@
+---
+layout: page
+title: Research
+permalink: /research/
+wide: true
+lede: >-
+  I build computer vision systems for medical endoscopy — from frame-level
+  detection and segmentation through 3D reconstruction, and out to real-time
+  deployment on hardware a clinician can actually use.
+---
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Interests</h2>
+  </div>
+
+  <div class="card-grid card-grid--two">
+    {%- for item in site.data.research.interests %}
+    <article class="card">
+      <h3 class="card__title">{{ item.title }}</h3>
+      <p class="card__body">{{ item.summary }}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Projects</h2>
+    <a class="section__more" href="{{ '/publications/' | relative_url }}">Publications</a>
+  </div>
+
+  <div class="card-grid">
+    {%- for project in site.data.research.projects %}
+      {% include research-card.html project=project %}
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">How I work</h2>
+  </div>
+
+  <div class="wrap--prose" style="padding-inline: 0;">
+    <p>
+      Clinical machine learning lives or dies on the parts that are not the
+      model. Most of my work sits in that surrounding space: designing the
+      annotation protocol so labels mean the same thing across annotators,
+      choosing evaluation that reflects the clinical question rather than the
+      convenient metric, and getting inference fast enough to run in the exam
+      room instead of overnight on a workstation.
+    </p>
+    <p>
+      That has meant coordinating the annotation of tens of thousands of nasal
+      endoscopy images and videos across anatomical and pathological classes,
+      building multitask architectures that share representation across
+      detection, segmentation, classification and depth estimation, and
+      preparing the technical documentation behind regulatory submissions for
+      an investigational AI endoscopy device.
+    </p>
+    <p>
+      The direction I am heading is spatial: moving from per-frame prediction to
+      procedure-level understanding, where the system knows where the endoscope
+      has been, what it has seen, and what it has missed.
+    </p>
+  </div>
+</section>
